@@ -1,0 +1,8 @@
+Django>=2.2.7
+requests>=2.25.0
+beautifulsoup4>=4.9.0
+reportlab>=3.5.0
+weasyprint>=52.0
+openai>=0.27.0
+lxml>=4.6.0
+Pillow>=8.0.0
